@@ -1,14 +1,18 @@
 # Jacob of Serugh: Qoruyo OCR Corpus
 
 This directory contains a complete page-level Qoruyo OCR corpus for the six
-Bedjan-Brock volumes of Jacob of Serugh used in this project. The current
-release contains the OCR text and its ordering metadata; source scans and
-prepared page images are not included at this stage.
+Bedjan-Brock volumes of Jacob of Serugh used in this project. It also records
+the source-edition links and the prepared page-crop archive used to generate
+the OCR.
 
 ## Contents
 
 - `03_qoruyo_ocr/vol1/` through `vol6/`: one UTF-8 plaintext OCR file per
   processed page.
+- `01_original_sources/`: source-edition links for the uncropped printed
+  volumes.
+- `02_prepared_page_crops/`: documentation and download link for the release
+  archive containing the cropped page images supplied to Qoruyo.
 - `jacob-of-serugh-volume-1-complete-qoruyo-ocr.txt` through
   `jacob-of-serugh-volume-6-complete-qoruyo-ocr.txt`: six numerically ordered
   merged transcriptions, placed in this directory for direct access.
@@ -91,5 +95,6 @@ from the published notebook.
 
 The OCR is a machine-generated transcription rather than a critical edition.
 It should be checked against the printed edition before scholarly citation or
-text-critical use. The page images may be added later to extend the same
-image-to-OCR reproducibility chain already available for the Isaac corpus.
+text-critical use. Together, `01_original_sources/`,
+`02_prepared_page_crops/`, and `03_qoruyo_ocr/` preserve the reproducibility
+chain from source edition to prepared crop to Qoruyo OCR output.
