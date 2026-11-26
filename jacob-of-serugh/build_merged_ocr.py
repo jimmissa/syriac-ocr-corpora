@@ -50,7 +50,7 @@ def page_block(volume: int, page: int, text: str) -> str:
 def main() -> None:
     manifest = {"volumes": [], "total_pages": 0}
 
-    for volume in range(1, 7):
+    for volume in range(1, 6):
         volume_dir = OCR_ROOT / f"vol{volume}"
         if not volume_dir.is_dir():
             raise FileNotFoundError(f"Missing OCR directory: {volume_dir}")

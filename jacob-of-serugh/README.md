@@ -1,20 +1,23 @@
 # Jacob of Serugh: Qoruyo OCR Corpus
 
-This directory contains a complete page-level Qoruyo OCR corpus for the six
-Bedjan-Brock volumes of Jacob of Serugh used in this project. It also records
-the source-edition links and the prepared page-crop archive used to generate
+This directory contains a page-level Qoruyo OCR corpus for the five volumes of
+Paul Bedjan's edition of Jacob of Serugh's homilies (*Homiliae selectae Mar-Jacobi
+Sarugensis*, Paris and Leipzig, 1905–1910), which are in the public domain. It
+also records the source editions and the prepared page crops used to generate
 the OCR.
+
+The sixth volume of the later Bedjan–Brock edition (Gorgias Press, 2006), edited
+by Sebastian Brock, is a recent publication and is not included.
 
 ## Contents
 
-- `03_qoruyo_ocr/vol1/` through `vol6/`: one UTF-8 plaintext OCR file per
+- `03_qoruyo_ocr/vol1/` through `vol5/`: one UTF-8 plaintext OCR file per
   processed page.
-- `01_original_sources/`: source-edition links for the uncropped printed
-  volumes.
-- `02_prepared_page_crops/`: documentation and download link for the release
-  archive containing the cropped page images supplied to Qoruyo.
+- `01_original_sources/`: the source editions.
+- `02_prepared_page_crops/`: documentation for the cropped page images
+  supplied to Qoruyo (not currently published).
 - `jacob-of-serugh-volume-1-complete-qoruyo-ocr.txt` through
-  `jacob-of-serugh-volume-6-complete-qoruyo-ocr.txt`: six numerically ordered
+  `jacob-of-serugh-volume-5-complete-qoruyo-ocr.txt`: five numerically ordered
   merged transcriptions, placed in this directory for direct access.
 - `manifest.json`: page counts, relative paths, page numbers, and SHA-256
   checksums for every page-level OCR file.
@@ -23,7 +26,7 @@ the OCR.
 - `qoruyo_parallel_kaggle.ipynb`: reproduces the volume-aware, parallelized
   Kaggle OCR workflow used for large image collections.
 
-The page-level collection contains 4,668 OCR files:
+The page-level collection contains 4,335 OCR files:
 
 | Volume | OCR pages |
 | --- | ---: |
@@ -32,7 +35,6 @@ The page-level collection contains 4,668 OCR files:
 | 3 | 912 |
 | 4 | 914 |
 | 5 | 899 |
-| 6 | 333 |
 
 ## Rebuilding merged texts
 
@@ -43,7 +45,7 @@ python3 build_merged_ocr.py
 ```
 
 The script discovers page files by their `_page_N.txt` suffix, orders them
-numerically within each volume, recreates the six merged files in this
+numerically within each volume, recreates the five merged files in this
 directory, and regenerates `manifest.json`.
 
 ## OCR workflow
@@ -85,9 +87,9 @@ processed simultaneously in separate Kaggle notebook sessions.
    directory. Output filenames use deterministic volume-wide page numbers, so
    independently processed parts do not overlap.
 
-The notebook handles Volumes 1-5 as single image collections. It also handles
-the two sequential image collections used for Volume 6, assigning the second
-collection an offset so that its output page numbers continue from the first.
+The notebook handles each volume as a single image collection. It can also
+process a volume supplied as two sequential image collections, assigning the
+second an offset so that its output page numbers continue from the first.
 Saved execution output and account-specific dataset paths have been removed
 from the published notebook.
 

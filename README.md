@@ -18,12 +18,10 @@ original/crop PDF for human review before Qoruyo OCR.
 
 [`isaac-of-antioch/`](isaac-of-antioch/) contains the complete 837-page Isaac
 of Antioch corpus with source images, prepared crops, and OCR.
-[`jacob-of-serugh/`](jacob-of-serugh/) contains 4,668 page-level OCR files from
-six volumes, together with one directly accessible merged text per volume. Its
-page images are not included in the current text-only release.
-
-[`NEXT_OCR_TARGETS.md`](NEXT_OCR_TARGETS.md) lists additional public-domain
-Syriac text editions that are good candidates for future OCR expansion.
+[`jacob-of-serugh/`](jacob-of-serugh/) contains 4,335 page-level OCR files from
+Bedjan's five public-domain volumes, together with one directly accessible
+merged text per volume. Its page images are not included in the current
+text-only release.
 
 [`isaac-of-nineveh/`](isaac-of-nineveh/) contains 638 uncropped source page
 images, a single archive of all 638 prepared page crops, 638 replacement
