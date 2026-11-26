@@ -60,8 +60,8 @@ kraken -i page.jpg page.txt \
   ocr -m SyrEastSyr_01_18.mlmodel --reorder --base-dir R
 ```
 
-See the repository's [printed-text workflow](../../docs/printed-text-ocr.md)
-and [right-to-left guidance](../../docs/right-to-left.md). Cite the relevant
+See the Qoruyo models guide's [printed-text workflow](https://github.com/jimmissa/qoruyo-models-guide/blob/main/docs/printed-text-ocr.md)
+and [right-to-left guidance](https://github.com/jimmissa/qoruyo-models-guide/blob/main/docs/right-to-left.md). Cite the relevant
 Zenodo model records rather than attributing the models to this repository.
 
 ## Parallel OCR in Kaggle

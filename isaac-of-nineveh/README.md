@@ -26,7 +26,7 @@ normal per-file limit; a Git LFS-enabled clone retrieves the complete ZIP.
 
 For a general reproducible route from uncropped page images to prepared crops,
 see the repository's optional
-[`document-ai-preprocessing/`](../../document-ai-preprocessing/) workflow. It
+[`document-ai-preprocessing/`](https://github.com/jimmissa/qoruyo-models-guide/tree/main/document-ai-preprocessing) workflow. It
 can apply the same layout-based preparation approach to this or another
 edition, followed by human review before OCR.
 

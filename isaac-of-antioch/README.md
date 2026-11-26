@@ -84,8 +84,8 @@ kraken -i page.jpg page.txt \
   ocr -m SyrEastSyr_01_18.mlmodel --reorder --base-dir R
 ```
 
-See the repository's [printed-text workflow](../../docs/printed-text-ocr.md)
-and [right-to-left guidance](../../docs/right-to-left.md). The original model
+See the Qoruyo models guide's [printed-text workflow](https://github.com/jimmissa/qoruyo-models-guide/blob/main/docs/printed-text-ocr.md)
+and [right-to-left guidance](https://github.com/jimmissa/qoruyo-models-guide/blob/main/docs/right-to-left.md). The original model
 records, rather than this repository, remain the authoritative sources for
 the models and their metadata.
 
